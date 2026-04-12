@@ -1,4 +1,5 @@
 import styles from './page.module.css';
+import WaitlistForm from '@/components/WaitlistForm';
 
 export default function Home() {
   return (
@@ -18,10 +19,7 @@ export default function Home() {
               JOIN THE WAITLIST FOR THE FIRST PLATFORM BUILT ON RAW FAILURE.<br/>
               NO PERFECTION. JUST HUMANS.
             </p>
-            <form className={styles.heroForm}>
-              <input type="email" placeholder="DROP YOUR EMAIL" className={styles.heroInput} required />
-              <button type="submit" className="btn">Let's Fail & build together</button>
-            </form>
+            <WaitlistForm />
             <div className={styles.heroDisclaimer}>GROW IN THE DARK. TALK TO STRANGERS. FAIL IN PUBLIC.</div>
           </div>
         </div>
